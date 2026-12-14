@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+title: "State of Commercial Web Performance, Technical SEO & AI/AEO Readiness in Egypt & GCC (2026)"
+message: "If you cite this open-data benchmark study in articles, reports, or AI/SEO analyses, please cite it using these metadata."
+type: dataset
+authors:
+  - name: "DoGether Tech Engineering Research"
+    website: "https://dogethertech.com"
+    email: "info@dogethertech.com"
+    city: "Cairo"
+    country: "EG"
+repository-code: "https://github.com/dogethertech-official/egypt-gcc-web-aeo-benchmark-2026"
+url: "https://dogethertech.com/tools/website-audit"
+license: MIT
+date-released: "2026-12-14"
+keywords:
+  - egypt
+  - gcc
+  - saudi-arabia
+  - web-performance
+  - technical-seo
+  - aeo
+  - geo
+  - llms-txt
+  - json-ld
+  - benchmark-dataset

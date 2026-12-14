@@ -1,0 +1,51 @@
+cohort_id,country,region,sector,http_status,analyzable,waf_challenge_detected,ttfb_ms,cdn_provider,html_kb,has_viewport,has_canonical,has_h1,has_og_image,has_hreflang,has_rtl_or_ar_lang,has_json_ld_schema,schema_type_count,schema_types,has_llms_txt,ai_robots_policy,has_whatsapp_cta
+EG-ECOM-01,EG,Egypt,E-Commerce & Retail,200,true,false,1366,Cloudflare,969.1,true,true,false,true,true,true,true,2,WebSite|Organization,false,allowed,false
+EG-ECOM-02,EG,Egypt,E-Commerce & Retail,200,true,false,575,Cloudflare,1634.7,true,false,false,false,false,true,true,3,WebSite|Organization|Store,true,allowed,false
+EG-ECOM-03,EG,Egypt,E-Commerce & Retail,200,true,false,415,Fastly/Varnish,1914.2,true,true,true,true,true,true,true,2,WebSite|Organization,true,allowed,false
+EG-ECOM-04,EG,Egypt,E-Commerce & Retail,200,true,false,1703,Cloudflare,783.1,true,true,false,false,false,true,true,2,Organization|WebSite,false,allowed,false
+EG-ECOM-05,EG,Egypt,E-Commerce & Retail,200,true,false,1163,Cloudflare,3890.5,true,true,false,false,true,true,true,2,Organization|WebSite,true,allowed,false
+EG-ECOM-06,EG,Egypt,E-Commerce & Retail,401,false,false,436,Cloudflare,,,,,,,,,,,false,allowed,
+EG-RE-01,EG,Egypt,Real Estate & Contracting,200,true,false,633,CloudFront,315.1,true,true,true,true,true,true,true,3,Organization|RealEstateAgent|MobileApplication,true,allowed,false
+EG-RE-02,EG,Egypt,Real Estate & Contracting,200,true,false,8177,Origin/Other,463.6,true,true,false,false,true,false,true,5,WebPage|ImageObject|BreadcrumbList|WebSite|Organization,false,allowed,false
+EG-RE-03,EG,Egypt,Real Estate & Contracting,200,true,false,3192,Cloudflare,260.4,true,false,true,false,true,false,true,1,RealEstateAgent,false,allowed,false
+EG-RE-04,EG,Egypt,Real Estate & Contracting,200,true,false,1329,Origin/Other,594.4,true,true,true,true,false,false,true,1,WebSite,false,allowed,true
+EG-RE-05,EG,Egypt,Real Estate & Contracting,200,true,false,1480,CloudFront,701.2,true,true,false,false,false,false,false,0,,false,restricted,false
+EG-RE-06,EG,Egypt,Real Estate & Contracting,200,true,false,1087,Origin/Other,405.9,true,true,true,true,true,true,true,1,Organization,true,allowed,true
+EG-TRV-01,EG,Egypt,Travel & Tourism,200,true,false,1001,Cloudflare,505,true,true,true,false,true,false,true,6,WebSite|Organization|TravelAgency|Blog|LocalBusiness|FAQPage,true,allowed,false
+EG-TRV-02,EG,Egypt,Travel & Tourism,200,false,true,695,Origin/Other,,,,,,,,,,,false,allowed,
+EG-TRV-03,EG,Egypt,Travel & Tourism,200,true,false,2041,Cloudflare,3.3,false,false,false,false,false,false,false,0,,false,no_robots_or_blocked,false
+EG-TRV-04,EG,Egypt,Travel & Tourism,200,true,false,1606,Cloudflare,117.6,true,true,false,true,true,false,false,0,,false,allowed,false
+EG-TRV-05,EG,Egypt,Travel & Tourism,0,false,false,1408,Origin/Other,,,,,,,,,,,false,no_robots_or_blocked,
+EG-TRV-06,EG,Egypt,Travel & Tourism,200,false,true,1690,Origin/Other,,,,,,,,,,,false,allowed,
+EG-HLTH-01,EG,Egypt,Healthcare & Clinics,200,true,false,594,Cloudflare,1386.3,true,true,true,true,true,true,true,1,Corporation,true,restricted,false
+EG-HLTH-02,EG,Egypt,Healthcare & Clinics,0,false,false,10513,Origin/Other,,,,,,,,,,,false,no_robots_or_blocked,
+EG-HLTH-03,EG,Egypt,Healthcare & Clinics,200,true,false,1626,Origin/Other,35.3,true,false,true,false,false,false,false,0,,false,allowed,true
+EG-HLTH-04,EG,Egypt,Healthcare & Clinics,200,true,false,1970,Cloudflare,1088.4,true,true,true,true,true,true,true,1,Organization,false,allowed,false
+EG-HLTH-05,EG,Egypt,Healthcare & Clinics,200,true,false,3856,Origin/Other,247.1,true,true,false,true,true,true,true,5,WebPage|ImageObject|BreadcrumbList|WebSite|Organization,false,no_robots_or_blocked,true
+EG-HLTH-06,EG,Egypt,Healthcare & Clinics,0,false,false,520,Origin/Other,,,,,,,,,,,false,no_robots_or_blocked,
+EG-B2B-01,EG,Egypt,B2B Tech & Fintech,200,true,false,819,CloudFront,121.8,true,false,false,false,false,false,false,0,,false,no_robots_or_blocked,false
+EG-B2B-02,EG,Egypt,B2B Tech & Fintech,200,true,false,3766,Cloudflare,489.6,true,true,true,true,true,false,true,5,WebPage|ImageObject|BreadcrumbList|WebSite|Organization,false,allowed,false
+EG-B2B-03,EG,Egypt,B2B Tech & Fintech,200,true,false,518,Origin/Other,7.4,true,true,false,true,false,false,false,0,,false,allowed,false
+EG-B2B-04,EG,Egypt,B2B Tech & Fintech,200,true,false,288,Origin/Other,2.6,true,false,false,false,false,false,false,0,,false,allowed,false
+EG-B2B-05,EG,Egypt,B2B Tech & Fintech,200,true,false,414,Cloudflare,46.8,true,false,true,true,false,false,false,0,,false,allowed,false
+EG-B2B-06,EG,Egypt,B2B Tech & Fintech,200,true,false,851,Cloudflare,566.5,true,true,true,true,true,false,true,2,Organization|WebSite,false,restricted,false
+GCC-ECOM-01,SA,GCC,E-Commerce & Retail,403,false,true,267,Cloudflare,,,,,,,,,,,false,allowed,
+GCC-ECOM-02,SA,GCC,E-Commerce & Retail,200,true,false,1156,Cloudflare,941.1,true,true,true,true,true,true,true,3,WebSite|Organization|Store,false,allowed,true
+GCC-ECOM-03,SA,GCC,E-Commerce & Retail,200,true,false,411,CloudFront,366.2,true,true,true,true,true,true,true,2,Organization|WebSite,false,restricted,false
+GCC-ECOM-04,SA,GCC,E-Commerce & Retail,200,true,false,519,CloudFront,708.8,true,true,true,false,true,true,true,1,Organization,false,allowed,false
+GCC-ECOM-05,AE,GCC,E-Commerce & Retail,200,true,false,392,Cloudflare,668.7,true,false,true,true,true,false,true,4,CollectionPage|Organization|WebSite|WebPage,false,allowed,false
+GCC-RE-01,SA,GCC,Real Estate & Contracting,200,true,false,788,Cloudflare,297.8,true,true,true,true,true,true,false,0,,false,allowed,false
+GCC-RE-02,AE,GCC,Real Estate & Contracting,403,false,true,365,Cloudflare,,,,,,,,,,,false,no_robots_or_blocked,
+GCC-RE-03,AE,GCC,Real Estate & Contracting,200,true,false,4136,CloudFront,393.5,true,true,true,false,true,true,false,0,,true,allowed,true
+GCC-RE-04,SA,GCC,Real Estate & Contracting,200,true,false,559,CloudFront,109.6,true,false,true,false,false,true,false,0,,false,allowed,true
+GCC-TRV-01,SA,GCC,Travel & Tourism,200,true,false,3503,Cloudflare,2184.7,true,true,true,true,true,false,true,2,Organization|FAQPage,false,allowed,true
+GCC-TRV-02,SA,GCC,Travel & Tourism,403,false,true,324,Cloudflare,,,,,,,,,,,false,no_robots_or_blocked,
+GCC-TRV-03,SA,GCC,Travel & Tourism,200,true,false,417,Origin/Other,5.9,true,false,true,false,false,false,false,0,,false,allowed,false
+GCC-TRV-04,AE,GCC,Travel & Tourism,200,true,false,704,Akamai,331.3,true,true,true,true,true,true,false,0,,true,allowed,true
+GCC-HLTH-01,SA,GCC,Healthcare & Clinics,200,true,false,3305,Origin/Other,319.6,true,true,false,true,false,false,false,0,,false,allowed,false
+GCC-HLTH-02,AE,GCC,Healthcare & Clinics,200,true,false,698,Origin/Other,367.4,true,true,true,true,false,false,true,4,MedicalOrganization|Hospital|WebSite|WebPage,true,allowed,false
+GCC-HLTH-03,SA,GCC,Healthcare & Clinics,200,true,false,1144,Origin/Other,95.6,true,true,true,true,false,true,false,0,,false,restricted,false
+GCC-B2B-01,SA,GCC,B2B Tech & Fintech,200,true,false,1713,Origin/Other,657.5,true,true,true,true,false,true,true,2,Organization|SoftwareApplication,false,allowed,false
+GCC-B2B-02,SA,GCC,B2B Tech & Fintech,403,false,true,846,Cloudflare,,,,,,,,,,,false,allowed,
+GCC-B2B-03,AE,GCC,B2B Tech & Fintech,200,true,false,1983,Cloudflare,179.1,true,true,true,true,true,true,true,3,Organization|WebSite|SoftwareApplication,true,allowed,false
+GCC-B2B-04,SA,GCC,B2B Tech & Fintech,200,true,false,993,Cloudflare,283.9,true,true,true,true,false,false,false,0,,true,allowed,false
