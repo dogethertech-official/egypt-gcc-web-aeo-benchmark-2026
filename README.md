@@ -90,11 +90,15 @@
 }
 ```
 
-## Related Free Diagnostic Tools (DoGether Tech)
+## Related Free Diagnostic Tools & 2026 Buyer Guides (DoGether Tech)
 
+- [Software Development Companies in Egypt (2026 Neutral 4-Tier Benchmark, EN)](https://dogethertech.com/en/egypt/software-companies)
+- [Website Development Cost in Egypt (6 Engineering Drivers & 3rd-Party Fees, EN)](https://dogethertech.com/en/egypt/website-development-cost)
 - [Free Website & AEO Technical Audit Checker](https://dogethertech.com/tools/website-audit)
+- [Free Egypt Payment & Shipping Fees Calculator (Paymob / Fawry / InstaPay / Bosta)](https://dogethertech.com/tools/egypt-payment-shipping-fees-calculator)
+- [Free Egypt Payroll, Social Insurance (Law 148/2019) & Tax Calculator](https://dogethertech.com/hr-payroll-software#egypt-payroll-tax-calculator)
 - [Free Saudi ZATCA Phase 2 Compliance Checker (EN)](https://dogethertech.com/en/tools/zatca-compliance-checker)
-- [Free Egypt ETA Law 206/2020 Compliance Checker](https://dogethertech.com/tools/eta-compliance-checker)
+- [Free Egypt ETA Law 206/2020 Compliance Checker & Live UUID Generator](https://dogethertech.com/tools/eta-compliance-checker)
 - [Free AI WhatsApp Cloud API + n8n ROI Calculator](https://dogethertech.com/tools/ai-whatsapp-automation-roi-calculator)
 - [Custom Software Engineering in Egypt & GCC — DoGether Tech](https://dogethertech.com/software-company)
 
